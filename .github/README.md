@@ -30,9 +30,7 @@ Copy the key value only. Do not add `Bearer ` or use a `platform-...` management
 
 ![Copy an Ace key or open Manage Keys (redacted)](../_assets/tutorial/get-api-key-en.png)
 
-2. Use a name such as `AstrBot Suno`. Set expiry/limits as needed and allow both `/suno/audios` and `/suno/tasks`. The screenshot’s Dify tutorial name is an older example.
-
-![Create an optional dedicated key (shared Ace page, not AstrBot)](../_assets/tutorial/create-api-key-en.png)
+2. Use a name such as `AstrBot Suno`. Set expiry/limits as needed and allow both `/suno/audios` and `/suno/tasks`.
 
 Images reused and checked on 2026-10-18; original capture dates were not supplied. Credentials and balance are redacted. [Sources and version limits](../_assets/tutorial/sources.json).
 

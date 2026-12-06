@@ -28,9 +28,7 @@
 
 ![复制 Ace Key 或管理专用 Key（已脱敏）](../_assets/tutorial/get-api-key-en.png)
 
-2. 可把名称设为 `AstrBot Suno`，按需要设置到期/限额；Allowed APIs 同时包含 `/suno/audios` 和 `/suno/tasks`。截图的 Dify tutorial 只是旧示例名称。
-
-![创建专用 Key（共享 Ace 页面，非 AstrBot）](../_assets/tutorial/create-api-key-en.png)
+2. 可把名称设为 `AstrBot Suno`，按需要设置到期/限额；Allowed APIs 同时包含 `/suno/audios` 和 `/suno/tasks`。
 
 图片于 2026-10-18 复用核验，原始拍摄日期未提供；凭据与余额已脱敏。 [来源和版本边界](../_assets/tutorial/sources.json)。
 
