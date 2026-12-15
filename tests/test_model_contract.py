@@ -22,7 +22,7 @@ def test_generated_model_list_and_tool_description_match_public_contract():
         [sys.executable, "scripts/sync_suno_models.py", "--check"], cwd=ROOT, check=True
     )
     assert MODELS == set(CONTRACT["models"])
-    assert len(MODELS) == 10
+    assert {"chirp-v6.1", "chirp-v6.1-wild"} <= MODELS
 
 
 @pytest.mark.asyncio

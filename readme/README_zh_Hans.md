@@ -8,6 +8,8 @@
 
 [English guide](../README.md) · [Suno API](https://platform.acedata.cloud/documents/4da95d9d-7722-4a72-857d-bf6be86036e9?utm_source=astrbot&utm_medium=referral&utm_campaign=evergreen) · [当前价格](https://platform.acedata.cloud/models?utm_source=astrbot&utm_medium=referral&utm_campaign=evergreen)
 
+在歌曲生成的 `model` 参数中选择 `chirp-v6.1`，或选择 `chirp-v6.1-wild` 探索更多曲风与配器变化。
+
 ## 1. 搜索与安装
 
 当前上游文档（2026-10-18）：侧栏 **插件 → 顶部插件 → 插件市场 / 已安装**；旧 4.28.2 英文界面可能显示 Extensions。插件参数在已安装卡片齿轮里设置，**不要把服务插件 Key 填进模型提供商**。
