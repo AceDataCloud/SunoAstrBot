@@ -8,6 +8,8 @@ This independent **Suno integration is provided by Ace Data Cloud**. It is not a
 
 [简体中文指南](readme/README_zh_Hans.md) · [Suno API](https://platform.acedata.cloud/documents/4da95d9d-7722-4a72-857d-bf6be86036e9?utm_source=astrbot&utm_medium=referral&utm_campaign=evergreen) · [Current prices](https://platform.acedata.cloud/models?utm_source=astrbot&utm_medium=referral&utm_campaign=evergreen)
 
+Set the song generation `model` to `chirp-v6.1` for standard V6.1 or `chirp-v6.1-wild` for variations in style and instrumentation.
+
 ## 1. Find and install
 
 Current upstream navigation (2026-10-18): **Plugins → Plugins → Plugin Market / Installed**. The earlier tested 4.28.2 English UI may label the section Extensions. Configure this service in the installed plugin gear; **do not paste its key into model-provider settings**.
